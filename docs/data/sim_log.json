@@ -63505,7 +63505,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -63697,7 +63697,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  }
 ]
