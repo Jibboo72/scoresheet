@@ -63337,7 +63337,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -63361,7 +63361,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -63385,7 +63385,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -63409,7 +63409,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -63433,7 +63433,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -63457,7 +63457,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -63481,7 +63481,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -63529,7 +63529,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -63553,7 +63553,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -63577,7 +63577,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -63601,7 +63601,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -63625,7 +63625,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -63649,7 +63649,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -63673,7 +63673,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -63698,6 +63698,126 @@
   "likely": false,
   "logged": "2026-11-28T20:41+00:00",
   "status": "win",
+  "units": null
+ },
+ {
+  "date": "2026-11-29",
+  "game_id": 2026020429,
+  "player_id": 8477956,
+  "name": "David Pastrnak",
+  "team": "BOS",
+  "opp": "VAN",
+  "market": "assist",
+  "kind": "watch",
+  "p": 0.6186,
+  "p_model": 0.6186,
+  "p_mkt": null,
+  "fair": -162,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "under": null,
+  "ev": null,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-11-29T21:03+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-11-29",
+  "game_id": 2026020429,
+  "player_id": 8479325,
+  "name": "Charlie McAvoy",
+  "team": "BOS",
+  "opp": "VAN",
+  "market": "assist",
+  "kind": "watch",
+  "p": 0.51,
+  "p_model": 0.51,
+  "p_mkt": null,
+  "fair": -104,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "under": null,
+  "ev": null,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-11-29T21:03+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-11-29",
+  "game_id": 2026020429,
+  "player_id": 8477496,
+  "name": "Elias Lindholm",
+  "team": "BOS",
+  "opp": "VAN",
+  "market": "assist",
+  "kind": "watch",
+  "p": 0.414,
+  "p_model": 0.414,
+  "p_mkt": null,
+  "fair": 142,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "under": null,
+  "ev": null,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-11-29T21:03+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-11-29",
+  "game_id": 2026020429,
+  "player_id": 8477956,
+  "name": "David Pastrnak",
+  "team": "BOS",
+  "opp": "VAN",
+  "market": "sog1.5",
+  "kind": "watch",
+  "p": 0.8588,
+  "p_model": 0.8588,
+  "p_mkt": null,
+  "fair": -608,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "under": null,
+  "ev": null,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-11-29T21:03+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-11-29",
+  "game_id": 2026020429,
+  "player_id": 8478498,
+  "name": "Jake DeBrusk",
+  "team": "VAN",
+  "opp": "BOS",
+  "market": "sog1.5",
+  "kind": "watch",
+  "p": 0.6973,
+  "p_model": 0.6973,
+  "p_mkt": null,
+  "fair": -230,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "under": null,
+  "ev": null,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-11-29T21:03+00:00",
+  "status": "pending",
   "units": null
  }
 ]
